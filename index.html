@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiba Muhammed Portfolio</title>
+    <!-- Font Awesome for the arrow icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* General Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; scroll-behavior: smooth; }
+        body { background-color: #111; color: #fff; line-height: 1.6; }
+
+        /* Navigation (Red) */
+        nav {
+            position: fixed; top: 0; width: 100%; background: #C00A35;
+            display: flex; justify-content: center; padding: 15px 0; z-index: 1000;
+        }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: 600; font-size: 14px; }
+        .green-text { color: #00FF00 !important; }
+
+        /* Hero / Home Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+            padding: 0 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.5rem; font-weight: bold; margin-bottom: 25px; }
+        
+        .btn { background: #C00A35; color: white; padding: 12px 30px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .green-bg { background: #00FF00 !important; color: #000 !important; }
+
+        /* About Section */
+        #about { padding: 80px 20px; background: #D1D9ED; color: #333; text-align: center; }
+        .profile-img { 
+            width: 200px; height: 200px; /* Limited size */
+            border-radius: 50%; object-fit: cover; 
+            border: 6px solid #C00A35; margin-bottom: 20px;
+        }
+
+        /* Skills Section (Orange Background) */
+        #skill { padding: 80px 10%; background: #D97324; color: white; }
+        .skill-content { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+        .skill-text { flex: 1; min-width: 300px; }
+        .skill-bars { flex: 1; min-width: 300px; }
+        
+        #skill h2 { font-size: 2rem; margin-bottom: 20px; }        .skill-text p { margin-bottom: 20px; text-align: justify; }
+
+        /* Percentage Bars */
+        .skill-box { margin-bottom: 15px; }
+        .bar-bg { background: rgba(255,255,255,0.3); height: 12px; border-radius: 6px; margin-top: 5px; }
+        .bar-fill { background: #C00A35; height: 100%; border-radius: 6px; }
+
+        /* Contact Section */
+        #contact { padding: 80px 20px; background: #2C3539; text-align: center; }
+        .contact-info { margin-top: 20px; }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed; bottom: 30px; right: 30px;
+            width: 50px; height: 50px;
+            background: #C00A35; color: white; border: none; border-radius: 50%;
+            cursor: pointer; font-size: 20px; display: none;
+            align-items: center; justify-content: center; z-index: 2000;
+        }
+
+        /* Footer (Yellow Text) */
+        footer { background: #000; color: yellow; text-align: center; padding: 25px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skill" class="nav-link">Skill</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Hello, I am Hiba Muhammed</h1>
+        <p>I am G11 Web Design student</p>
+        <button class="btn js-btn" onclick="location.href='#contact'">contact</button>
+    </header>
+
+    <section id="about">
+        <img src="Hijabi.jpg" alt="Profile" class="profile-img">
+        <h2>About Me</h2>
+        <p>Hi, my name is Hiba Muhammed. I am a grade 11 Web Design student.</p>
+    </section>
+
+    <section id="skill">
+        <h2>My creative Skills</h2>
+        <div class="skill-content">
+            <div class="skill-text">                <p>my creative skill helps me think of new ideas and use my imagination.Ienjoy creating think like writing or drawing because it makes me happy.</p>
+                <button class="btn js-btn">Read More</button>
+            </div>
+            <div class="skill-bars">
+                <div class="skill-box">
+                    <p>HTML 80%</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-box">
+                    <p>CSS 85%</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-box">
+                    <p>PHP 40%</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 40%;"></div></div>
+                </div>
+                <div class="skill-box">
+                    <p>JAVASCRIPT 55%</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 55%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea rows="5" placeholder="Message"></textarea>
+                <!-- SEND MESSAGE: SCROLL TO TOP & TURN GREEN -->
+                <button class="btn js-color-btn back-to-top">send message</button>
+            </div>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+          <p>Please contact and support me, just send your subjects and let me help you!</p><br>
+                <p>👤 address</p>
+                <p>📞 +251-9*****</p>
+                <p>✉️ contact@hiba.com</p>
+                <div class="social-icons">
+                    <span>f</span> <span>y</span> <span>i</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" id="backBtn"><i class="fas fa-arrow-up"></i></button>
+
+    <footer>
+        @copy right hiba website all right reserve
+    </footer>
+
+    <script>
+        // Color change on click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('green-text'));
+                this.classList.add('green-text');
+            });
+        });
+
+        document.querySelectorAll('.js-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.add('green-bg');
+            });
+        });
+
+        // Back to top button
+        const backBtn = document.getElementById('backBtn');
+        window.onscroll = function() {
+            if (document.documentElement.scrollTop > 200) { backBtn.style.display = "flex"; } 
+            else { backBtn.style.display = "none"; }
+        };
+        backBtn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
